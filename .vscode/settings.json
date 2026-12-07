@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.env.linux": {
+    "PATH": "${workspaceFolder}/.pixi/envs/default/bin:${env:PATH}"
+  }
+}
